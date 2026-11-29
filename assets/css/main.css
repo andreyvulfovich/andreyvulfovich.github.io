@@ -788,3 +788,9 @@ main .publication {
 .pub-link {
   white-space: nowrap;
 }
+
+@media (min-width: 801px) {
+  .career-list:has(> .career-entry:last-child:nth-child(4)) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
