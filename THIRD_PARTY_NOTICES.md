@@ -1,10 +1,6 @@
-# Design and third-party notices
+# Third-party notices
 
-The Home and Publications layouts and local stylesheet are adapted from Bowen Yang’s public academic website, https://bowen-yang.com/ . That website identifies its layouts as reduced adaptations of al-folio v0.14.0. Design credit is retained in the website footer. Academic content has been replaced with Andrey Vulfovich’s own material. Personal photographs, publication text, analytics, and contact details belonging to Bowen Yang are not included.
-
-al-folio: https://github.com/alshedivat/al-folio
-
-The upstream al-folio license is reproduced below:
+This website's layout and stylesheet are adapted from al-folio: https://github.com/alshedivat/al-folio
 
 The MIT License (MIT)
 

@@ -1,5 +1,3 @@
-/* Lightweight local stylesheet for the reduced al-folio layout. */
-/* Design tokens and base styles */
 :root {
   --accent: #8b255d;
   --text: #25272c;
@@ -51,7 +49,6 @@ a:focus-visible {
   padding-block: 22px;
 }
 
-/* Brand and primary navigation */
 .brand {
   font-family: inherit;
   font-size: 20px;
@@ -84,7 +81,6 @@ nav a[aria-current] {
   border-bottom: 2px solid var(--accent);
 }
 
-/* Content typography and page spacing */
 main.container {
   min-height: 65vh;
   padding-block: 52px 70px;
@@ -128,7 +124,6 @@ h3 {
   font-weight: 650;
 }
 
-/* Legacy portrait helpers and shared figures */
 .profile {
   width: min(var(--profile-width), 45%);
   margin-bottom: 24px;
@@ -196,8 +191,6 @@ figcaption {
   font-size: 15px;
 }
 
-/* Reusable home sections, news, and publications */
-/* Appointments and education: vertical on small screens, horizontal on desktop. */
 .career-list {
   display: grid;
   margin-block: 26px 32px;
@@ -319,7 +312,6 @@ figcaption {
     align-items: start;
   }
 
-  /* Education has two milestones; appointments has three. */
   .career-list:has(> .career-entry:last-child:nth-child(2)) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -395,7 +387,6 @@ figcaption {
   margin-bottom: 16px;
 }
 
-/* Full News archive: year landmarks and clearly separated, compact rows. */
 .news-archive {
   max-width: 920px;
 }
@@ -473,7 +464,6 @@ time {
   font-size: 14px;
 }
 
-/* Footer, accessibility, and base responsive rules */
 .site-footer {
   border-top: 1px solid var(--border);
   color: var(--muted);
@@ -546,7 +536,6 @@ nav {
   }
 }
 
-/* Home title and quotation */
 h1.post-title {
   font-weight: 700;
 }
@@ -570,7 +559,6 @@ h1.post-title strong {
   color: var(--muted);
 }
 
-/* Profile links and header portrait */
 .profile-links {
   display: flex;
   align-items: center;
@@ -628,7 +616,6 @@ h1.post-title strong {
   }
 }
 
-/* Email row and text alignment */
 .email-row {
   display: flex;
   flex-wrap: wrap;
@@ -641,14 +628,12 @@ main li {
   text-align: justify;
 }
 
-/* Keep identity details, quotes, and captions left-aligned. */
 main .desc,
 main .bio-quote,
 main figcaption {
   text-align: left;
 }
 
-/* Left alignment is easier to read on narrow screens. */
 @media (max-width: 600px) {
   main p,
   main li {
@@ -656,7 +641,6 @@ main figcaption {
   }
 }
 
-/* Bibliography numbering and alignment */
 ol.bibliography {
   list-style: none;
   padding-left: 0;
@@ -667,7 +651,6 @@ main .publication {
   text-align: left;
 }
 
-/* Project cards */
 .project-list {
   display: grid;
   gap: 20px;
@@ -701,13 +684,11 @@ main .publication {
   font-size: 14px;
 }
 
-/* Navigation alignment overrides */
 .header-inner nav {
   margin-left: auto;
   justify-content: flex-end;
 }
 
-/* Keep navigation left-aligned on smaller screens. */
 @media (max-width: 800px) {
   .header-inner nav {
     margin-left: 0;
@@ -715,7 +696,6 @@ main .publication {
   }
 }
 
-/* Gallery cards and responsive columns */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -770,5 +750,41 @@ main .publication {
   }
 }
 
-/* Long email addresses and reference links remain within narrow viewports. */
 .email-row a,.publication a{overflow-wrap:anywhere}
+
+.honors-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.honors-list li {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 18px;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.honors-list .honors-year {
+  color: var(--muted);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.honors-list .honors-org {
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .honors-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    margin-bottom: 14px;
+  }
+}
+
+.pub-link {
+  white-space: nowrap;
+}
